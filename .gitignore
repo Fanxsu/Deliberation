@@ -1,0 +1,39 @@
+# Deliberation outputs and follow-up discussions
+discussions/
+
+# Local machine-specific configuration
+local/
+
+# WorkBuddy/OpenCode runtime state and session exports
+.workbuddy/
+.opencode/
+session-exports/
+*.session.json
+*.session.jsonl
+*.transcript.json
+*.transcript.md
+
+# Databases and credentials
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+
+# Dependencies and local tooling
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
